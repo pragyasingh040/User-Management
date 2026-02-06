@@ -1,0 +1,2 @@
+JOD- typescript first validation library mean whtaever dtata came from user in form API , API request , it ensure the data is in right form or not so that we can avoid sending wrong data in a database
+we do not have to write if else condition for validation
